@@ -1,0 +1,51 @@
+[colors.primary]
+background = "#000000"
+foreground = "#fcfcfa"
+
+[colors.cursor]
+text = "#2d2a2e"
+cursor = "#ffffff"
+
+[colors.vi_mode_cursor]
+text = "#2d2a2e"
+cursor = "#ffffff"
+
+[colors.search.matches]
+foreground = "#2d2a2e"
+background = "#ffd866"
+
+[colors.search.focused_match]
+foreground = "#2d2a2e"
+background = "#ff6188"
+
+[colors.footer_bar]
+foreground = "#2d2a2e"
+background = "#fcfcfa"
+
+[colors.selection]
+text = "#ffffff"
+background = "#5b595c"
+
+[colors.normal]
+black = "#2d2a2e"
+red = "#ff6188"
+green = "#a9dc76"
+yellow = "#ffd866"
+blue = "#78dce8"
+magenta = "#ab9df2"
+cyan = "#78dce8"
+white = "#fcfcfa"
+
+[colors.bright]
+black = "#727072"
+red = "#ff7f9f"
+green = "#bde597"
+yellow = "#ffe28a"
+blue = "#9ae6ef"
+magenta = "#c2b8f6"
+cyan = "#9ae6ef"
+white = "#ffffff"
+
+# Verre plus transparent que le 0.65 par défaut du mode Glassy
+[window]
+opacity = 0.33

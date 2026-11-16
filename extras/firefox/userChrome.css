@@ -1,0 +1,83 @@
+/* Monokai Pro pour l'interface de Firefox
+   (couleurs de ~/.config/omarchy/themes/monokai-pro/colors.toml) */
+:root {
+  --mp-bg: #000000;
+  --mp-raised: #19181a;
+  --mp-button: #2d2a2e;
+  --mp-border: #403e41;
+  --mp-sel: #5b595c;
+  --mp-fg: #fcfcfa;
+  --mp-dim: #939293;
+  --mp-accent: #ffd866;
+
+  --lwt-accent-color: var(--mp-bg) !important;
+  --lwt-accent-color-inactive: var(--mp-bg) !important;
+  --lwt-text-color: var(--mp-fg) !important;
+  --toolbox-bgcolor: var(--mp-bg) !important;
+  --toolbox-bgcolor-inactive: var(--mp-bg) !important;
+  --toolbox-textcolor: var(--mp-fg) !important;
+  --toolbox-textcolor-inactive: var(--mp-dim) !important;
+  --toolbar-bgcolor: var(--mp-raised) !important;
+  --toolbar-color: var(--mp-fg) !important;
+  --toolbarbutton-icon-fill: var(--mp-fg) !important;
+  --toolbarbutton-icon-fill-attention: var(--mp-accent) !important;
+  --toolbarbutton-hover-background: var(--mp-border) !important;
+  --toolbarbutton-active-background: var(--mp-sel) !important;
+  --tab-selected-bgcolor: var(--mp-raised) !important;
+  --tab-selected-textcolor: var(--mp-fg) !important;
+  --tab-hover-background-color: var(--mp-button) !important;
+  --tab-loading-fill: var(--mp-accent) !important;
+  --tabs-navbar-separator-color: var(--mp-border) !important;
+  --chrome-content-separator-color: var(--mp-border) !important;
+  --toolbar-field-background-color: var(--mp-bg) !important;
+  --toolbar-field-color: var(--mp-fg) !important;
+  --toolbar-field-border-color: var(--mp-border) !important;
+  --toolbar-field-focus-background-color: var(--mp-bg) !important;
+  --toolbar-field-focus-color: var(--mp-fg) !important;
+  --toolbar-field-focus-border-color: var(--mp-accent) !important;
+  --urlbar-box-bgcolor: var(--mp-button) !important;
+  --urlbar-box-hover-bgcolor: var(--mp-border) !important;
+  --urlbar-box-focus-bgcolor: var(--mp-button) !important;
+  --urlbarView-highlight-background: var(--mp-sel) !important;
+  --urlbarView-highlight-color: #ffffff !important;
+  --urlbarView-hover-background: var(--mp-button) !important;
+  --urlbarView-separator-color: var(--mp-border) !important;
+  --arrowpanel-background: var(--mp-raised) !important;
+  --arrowpanel-color: var(--mp-fg) !important;
+  --arrowpanel-border-color: var(--mp-border) !important;
+  --panel-separator-color: var(--mp-border) !important;
+  --panel-item-hover-bgcolor: var(--mp-border) !important;
+  --panel-item-active-bgcolor: var(--mp-sel) !important;
+  --menu-background-color: var(--mp-raised) !important;
+  --menu-color: var(--mp-fg) !important;
+  --menu-border-color: var(--mp-border) !important;
+  --menuitem-hover-background-color: var(--mp-sel) !important;
+  --sidebar-background-color: var(--mp-bg) !important;
+  --sidebar-text-color: var(--mp-fg) !important;
+  --sidebar-border-color: var(--mp-border) !important;
+  --tabpanel-background-color: var(--mp-bg) !important;
+  --focus-outline-color: var(--mp-accent) !important;
+  --color-accent-primary: var(--mp-accent) !important;
+  --color-accent-primary-hover: #ffe28a !important;
+  --color-accent-primary-active: #ffe28a !important;
+  --button-background-color-primary: var(--mp-accent) !important;
+  --button-background-color-primary-hover: #ffe28a !important;
+  --button-background-color-primary-active: #ffe28a !important;
+  --button-text-color-primary: #000000 !important;
+  --link-color: #78dce8 !important;
+  --attention-dot-color: var(--mp-accent) !important;
+}
+
+#navigator-toolbox {
+  background-color: var(--mp-bg) !important;
+  color: var(--mp-fg) !important;
+  border-bottom-color: var(--mp-border) !important;
+}
+#nav-bar, #PersonalToolbar, findbar {
+  background-color: var(--mp-raised) !important;
+  color: var(--mp-fg) !important;
+}
+.tab-background[selected] { box-shadow: inset 0 -2px var(--mp-accent) !important; }
+#sidebar-box, #sidebar-main, #sidebar-header { background-color: var(--mp-bg) !important; color: var(--mp-fg) !important; }
+menupopup, panel { --panel-background: var(--mp-raised) !important; --panel-color: var(--mp-fg) !important; --panel-border-color: var(--mp-border) !important; }
+::selection { background-color: var(--mp-sel); color: #ffffff; }

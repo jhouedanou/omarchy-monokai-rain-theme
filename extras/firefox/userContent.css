@@ -1,0 +1,31 @@
+/* Monokai Pro pour les pages internes de Firefox (nouvel onglet, paramètres…).
+   Les sites web ne sont pas modifiés. */
+@-moz-document url-prefix("about:"), url-prefix("chrome:") {
+  :root {
+    --newtab-background-color: #000000 !important;
+    --newtab-background-color-secondary: #19181a !important;
+    --newtab-text-primary-color: #fcfcfa !important;
+    --newtab-primary-action-background: #ffd866 !important;
+    --newtab-primary-element-text-color: #000000 !important;
+    --in-content-page-background: #000000 !important;
+    --in-content-page-color: #fcfcfa !important;
+    --in-content-box-background: #19181a !important;
+    --in-content-box-border-color: #403e41 !important;
+    --in-content-border-color: #403e41 !important;
+    --in-content-primary-button-background: #ffd866 !important;
+    --in-content-primary-button-background-hover: #ffe28a !important;
+    --in-content-primary-button-background-active: #ffe28a !important;
+    --in-content-primary-button-text-color: #000000 !important;
+    --background-color-canvas: #000000 !important;
+    --background-color-box: #19181a !important;
+    --border-color: #403e41 !important;
+    --text-color: #fcfcfa !important;
+    --color-accent-primary: #ffd866 !important;
+    --color-accent-primary-hover: #ffe28a !important;
+    --color-accent-primary-active: #ffe28a !important;
+    --button-text-color-primary: #000000 !important;
+    --link-color: #78dce8 !important;
+    --link-color-hover: #9ae6ef !important;
+    --focus-outline-color: #ffd866 !important;
+  }
+}

@@ -1,0 +1,4 @@
+*.bak.*
+extras/plymouth/*.png
+extras/plymouth/omarchy-matrix.script
+extras/plymouth/omarchy-matrix.plymouth

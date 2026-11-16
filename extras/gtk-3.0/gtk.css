@@ -1,0 +1,142 @@
+/* Monokai Pro pour GTK3 : Adwaita sombre + couleurs de
+   ~/.config/omarchy/themes/monokai-pro/colors.toml */
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");
+
+@define-color mp_bg #000000;
+@define-color mp_raised #19181a;
+@define-color mp_border #403e41;
+@define-color mp_fg #fcfcfa;
+@define-color mp_dim #939293;
+@define-color mp_muted #727072;
+@define-color mp_sel #5b595c;
+@define-color mp_accent #ffd866;
+@define-color mp_red #ff6188;
+@define-color mp_green #a9dc76;
+
+@define-color theme_bg_color @mp_raised;
+@define-color theme_fg_color @mp_fg;
+@define-color theme_base_color @mp_bg;
+@define-color theme_text_color @mp_fg;
+@define-color theme_selected_bg_color @mp_sel;
+@define-color theme_selected_fg_color #ffffff;
+@define-color insensitive_bg_color @mp_raised;
+@define-color insensitive_fg_color @mp_muted;
+@define-color insensitive_base_color @mp_bg;
+@define-color theme_unfocused_bg_color @mp_raised;
+@define-color theme_unfocused_fg_color @mp_fg;
+@define-color theme_unfocused_base_color @mp_bg;
+@define-color theme_unfocused_text_color @mp_fg;
+@define-color theme_unfocused_selected_bg_color @mp_sel;
+@define-color theme_unfocused_selected_fg_color #ffffff;
+@define-color borders @mp_border;
+@define-color unfocused_borders @mp_border;
+@define-color warning_color #fc9867;
+@define-color error_color @mp_red;
+@define-color success_color @mp_green;
+
+* { outline-color: alpha(@mp_accent, 0.5); }
+
+window, dialog, .background, box, grid, paned, stack, viewport, scrolledwindow,
+frame, notebook > stack, statusbar, toolbar, .toolbar, menubar, .menubar {
+  background-color: @mp_raised;
+  color: @mp_fg;
+}
+label { color: @mp_fg; }
+label:disabled, *:disabled { color: @mp_muted; }
+
+.view, treeview.view, iconview, textview, textview text, list, entry, spinbutton {
+  background-color: @mp_bg;
+  color: @mp_fg;
+}
+entry, spinbutton, combobox button, frame > border, scrolledwindow, notebook,
+notebook > header, paned > separator, separator, toolbar, menubar {
+  border-color: @mp_border;
+}
+paned > separator, separator { background-color: @mp_border; }
+entry { caret-color: @mp_accent; background-image: none; }
+entry:focus { border-color: @mp_accent; box-shadow: inset 0 0 0 1px @mp_accent; }
+
+*:selected, .view:selected, treeview.view:selected, entry selection,
+textview text selection, label selection, list row:selected {
+  background-color: @mp_sel;
+  color: #ffffff;
+}
+
+treeview.view header button, treeview header button {
+  background-color: @mp_raised;
+  background-image: none;
+  color: @mp_dim;
+  border-color: @mp_border;
+  box-shadow: none;
+}
+treeview.view header button:hover { color: @mp_fg; }
+
+button {
+  background-color: #2d2a2e;
+  background-image: none;
+  color: @mp_fg;
+  border-color: @mp_border;
+  box-shadow: none;
+  text-shadow: none;
+  -gtk-icon-shadow: none;
+}
+button:hover { background-color: @mp_border; }
+button:active, button:checked { background-color: @mp_sel; }
+button:disabled { background-color: @mp_raised; color: @mp_muted; }
+button.flat, toolbar button, .toolbar button {
+  background-color: transparent;
+  border-color: transparent;
+}
+toolbar button:hover, .toolbar button:hover, button.flat:hover { background-color: @mp_border; }
+toolbar button:checked, .toolbar button:checked { background-color: @mp_sel; }
+button.suggested-action { background-color: @mp_accent; color: #000000; border-color: @mp_accent; }
+button.suggested-action label { color: #000000; }
+button.destructive-action { background-color: @mp_red; color: #000000; border-color: @mp_red; }
+
+menubar > menuitem:hover, menu menuitem:hover, .menu menuitem:hover, popover modelbutton:hover {
+  background-color: @mp_sel;
+  color: #ffffff;
+}
+menu, .menu, .context-menu, popover, popover.background, tooltip, tooltip.background {
+  background-color: @mp_raised;
+  color: @mp_fg;
+  border: 1px solid @mp_border;
+}
+menu menuitem, menu menuitem label, tooltip label { color: @mp_fg; }
+menu menuitem:disabled label { color: @mp_muted; }
+menu separator { background-color: @mp_border; }
+
+notebook > header { background-color: @mp_bg; }
+notebook > header tab { color: @mp_dim; background-color: transparent; border-color: transparent; }
+notebook > header tab:hover { color: @mp_fg; }
+notebook > header tab:checked {
+  color: @mp_fg;
+  background-color: @mp_raised;
+  box-shadow: inset 0 -2px @mp_accent;
+}
+notebook > header.bottom tab:checked { box-shadow: inset 0 2px @mp_accent; }
+
+scrollbar, scrollbar trough { background-color: @mp_bg; border-color: @mp_border; }
+scrollbar slider { background-color: @mp_sel; }
+scrollbar slider:hover { background-color: @mp_muted; }
+scrollbar slider:active { background-color: @mp_accent; }
+
+progressbar trough, scale trough, levelbar trough { background-color: @mp_border; border-color: @mp_border; }
+progressbar progress, scale highlight, levelbar block.filled {
+  background-color: @mp_accent;
+  background-image: none;
+  border-color: @mp_accent;
+}
+check, radio { background-color: @mp_bg; background-image: none; border-color: @mp_muted; color: @mp_accent; }
+check:checked, radio:checked { border-color: @mp_accent; }
+switch:checked { background-color: @mp_accent; }
+
+headerbar, .titlebar {
+  background-color: @mp_bg;
+  background-image: none;
+  color: @mp_fg;
+  border-color: @mp_border;
+  box-shadow: none;
+}
+infobar, .info { background-color: @mp_border; color: @mp_fg; }
+link, *:link { color: #78dce8; }
